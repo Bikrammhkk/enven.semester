@@ -2,13 +2,13 @@ import { initializeApp, getApps, type FirebaseApp } from "firebase/app";
 import { getDatabase } from "firebase/database";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyD4AduRftjuvRjQVyaG599TBrwg2MUl82U",
-  authDomain: "previous-year-question-p-15701.firebaseapp.com",
-  databaseURL: "https://previous-year-question-p-15701-default-rtdb.firebaseio.com",
-  projectId: "previous-year-question-p-15701",
-  storageBucket: "previous-year-question-p-15701.appspot.com",
-  messagingSenderId: "557731065291",
-  appId: "1:557731065291:web:213770145be93fa9bd1a4e"
+  apiKey: "AIzaSyDb9SD1vIyxEJHZjoGKGLtN0wRbn775BII",
+  authDomain: "previousq2.firebaseapp.com",
+  databaseURL: "https://previousq2-default-rtdb.firebaseio.com",
+  projectId: "previousq2",
+  storageBucket: "previousq2.firebasestorage.app",
+  messagingSenderId: "1080120595675",
+  appId: "1:1080120595675:web:8c0213aa10bc2b5b3728fe"
 };
 
 let app: FirebaseApp;
