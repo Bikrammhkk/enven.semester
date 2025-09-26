@@ -63,7 +63,7 @@ export function Header() {
         </Sheet>
 
         <h1 className="text-xl font-bold text-text-primary">
-          Odd Semester PYQS
+          Even Semester PYQs
         </h1>
       </div>
     </header>
